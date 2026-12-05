@@ -19,7 +19,7 @@ Ter o [Node.js](https://nodejs.org) instalado no computador.
 1. Baixe o projeto (clone o repositório):
 
 ```bash
-git clone <link-do-repositorio>
+git clone https://github.com/SalomaoJunior22/gerenciador-tarefas.git
 ```
 
 2. Entre na pasta do projeto:
